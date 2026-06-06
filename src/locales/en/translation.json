@@ -1,0 +1,17 @@
+{
+    "aboutMe": "AboutMe",
+    "skills": "Skills",
+   "myProjects": "MyProjects",
+   "contacts": "Contacts",
+    "welcome": "Welcome to my website!",
+    "profession": "Fronted developer & artist",
+    "seeWorks": "See my works",
+   "contactMe": "Сontact me",
+   "myS": "MySkills",
+   "seeDemo": "See Demo",
+    "call": "Call - ",
+   "write": "Write - ",
+    "findMe": "You can also find me:",
+   "intro": "Hi, I'm Mohinur. Beginner fronted developer and artist.",
+  "description": "I like creating soft and emotional web experiences. My projects combine frontend development, illustrations and atmospheric design inspired by music and stories. Currently learning React and improving my UI skills."
+  }

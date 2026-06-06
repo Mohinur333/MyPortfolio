@@ -1,0 +1,17 @@
+$Share: ('Regular', 400);
+@each $name, $weight in $Share {
+    @font-face {
+        font-family: 'Share';
+        src: url('/public/fonts/ShareTechMono-#{$name}.ttf');
+        font-weight: $weight;
+    }
+}
+
+$Cas: ('Italic', 400);
+@each $name, $weight in $Cas {
+    @font-face {
+        font-family: 'Cas';
+        src: url('/public/fonts/CascadiaMono-#{$name}.ttf');
+        font-weight: $weight;
+    }
+}

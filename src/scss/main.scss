@@ -1,0 +1,760 @@
+@import url(./fonts.scss);
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+button, input{
+    border: none;
+    outline: none;
+     background: none;
+     cursor: pointer;
+     font-family: inherit;
+ }
+
+//  body{
+//    //background: rgb(206, 206, 206);
+//  background: #949494;
+//  }
+
+ .app.dark{
+    background-color: #949494;
+ }
+
+ .app.light{
+    background-color: rgb(206, 206, 206);
+ }
+
+//  html[lang == 'en] body{
+//     scroll-behavior: smooth;
+//     font-family: 'Share', sans-serif;
+//  }
+
+html:lang(en) body{
+    font-family: 'Share';
+}
+
+html:lang(ru) body{
+    font-family: 'Cas';
+    font-style: Italic;
+}
+
+
+
+
+.container{
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+
+.header{
+    border: 3px solid #242424;
+    padding: 20px;
+    &__container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        @media(max-width: 826px)  {
+            flex-direction: column;
+            gap: 20px;    
+        }
+    }
+    &__list{
+        display: flex;
+        gap: 80px;
+        transition: 0.3s;
+        @media(max-width: 826px)  {
+            flex-direction: column;
+            gap: 30px;   
+            text-align: center; 
+        }
+        &:hover{
+            transform: scale(1.05);
+        }
+    }
+    &__lang{
+        font-family: 'Share';
+        color: #242424;
+        font-size: 20px;
+       border: 2px solid #242424;
+       border-radius: 50%;
+       width: 50px;
+       height: 50px;
+       transition: 0.3s;
+       
+        &:hover{
+            color: #ffffff;
+            border-color: #ffffff;
+            transform: scale(1.05);
+        }
+       
+    }
+    &__link{
+        font-family: 'Share';
+font-weight: 400;
+font-size: 24px;
+color: #242424;
+transition: 0.3s;
+&:hover{
+    color: #ffffff;
+}
+    }
+    &__img{
+        width: 56px;
+        height: 56px;
+        transition: 0.3s;
+        &:hover{
+            transform: scale(1.05);
+        }
+    }
+    
+}
+
+
+
+.intro{
+   
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    border-bottom: 3px solid #242424;
+    
+    &__main{
+        
+    background: url('/public/images/me1.png') no-repeat center/cover;
+    height: 100vh;
+    width: 100%;
+    @media (max-width: 546px) {
+       background-position: right;
+           
+        }
+   
+  
+    }
+    &__title{
+        margin-top: 170px;
+        font-family: 'Share';
+font-size: 60px;
+color: #242424;
+margin-left: 200px;
+@media (max-width: 1348px) {
+    margin-left: 100px;
+}
+@media (max-width: 1096px) {
+    margin-left: 50px;
+    font-size: 50px;
+}
+@media (max-width: 704px) {
+    margin-left: 20px;
+
+}
+@media (max-width: 704px) {
+    font-size: 40px;
+
+}
+
+    }
+    &__text{
+        font-family: 'Share';
+font-size: 50px;
+color: #ffffff;
+margin-left: 200px;
+margin-top: 50px;
+ @media (max-width: 1348px) {
+     margin-left: 100px;
+ }
+ @media (max-width: 1096px) {
+    margin-left: 50px;
+    font-size: 40px;
+}
+@media (max-width: 704px) {
+    font-size: 35px;
+
+}
+@media (max-width: 546px) {
+  font-size: 30px;
+   
+}
+     }
+    &__buttons{
+         display: flex;
+         gap: 40px;
+      justify-content: left;
+        margin-top: 180px;
+         margin-left: 150px;
+         @media(max-width: 1540px)  {
+            margin-left: 80px;
+         }
+         @media (max-width: 1028px) {
+    margin-left: 20px;
+   
+        }
+        @media (max-width: 704px) {
+   margin-top: 100px;
+
+        }
+        @media (max-width: 482px) {
+           flex-direction: column;
+          margin-left: 150px;
+        }
+        @media (max-width: 358px) {
+           
+           margin-left: 100px;
+         }
+     }
+    &__btn{
+        font-family: 'Share';
+        font-size: 40px;
+        color: #242424;
+        border: 3px solid #242424;
+width: 400px;
+height: 120px;
+transition: 0.3s;
+@media(max-width: 1380px)  {
+    width: 350px;
+height: 120px;        
+}
+@media(max-width: 1178px)  {
+    width: 300px;
+height: 100px;    
+font-size: 30px;    
+}
+@media(max-width: 826px)  {
+        width: 250px;
+
+}
+@media (max-width: 546px) {
+  width: 200px;
+  height: 80px;
+  font-size: 25px;
+     
+  }
+
+&:hover{
+    color: #ffffff;
+    transform: scale(1.05);
+    border-color: #ffffff;
+    
+
+}
+    }
+    }
+
+    
+
+    .about{
+    &__box{
+        display: flex;
+        margin-top: 60px;
+        gap: 200px;
+
+        @media (max-width: 1012px) {
+            
+            gap: 100px;
+         }
+         @media (max-width: 704px) {
+        flex-direction: column;
+        }
+    }
+    
+    
+    &__together{
+        display: flex;
+        font-family: 'Share';
+        font-size: 30px;
+    }
+    &__text{
+        margin-top: 30px;
+        font-family: 'Share';
+        font-size: 30px;
+        color: #ffffff;
+        @media (max-width: 1122px) {
+           font-size: 20px;
+        }
+        
+    }
+    &__text2{
+        margin-top: 30px;
+        font-family: 'Share';
+        font-size: 20px;
+        color: #242424;
+        @media (max-width: 896px) {
+            font-size: 16px;
+               }
+    }
+    &__title{
+        margin-top: 30px;
+        font-family: 'Share';
+        font-size: 50px;
+        color: #242424;
+        @media (max-width: 804px) {
+            margin-top: 15px;
+                
+         }
+    }
+    &__img3{
+        border-radius: 20px;
+        border: 2px solid white;
+       width: 420px;
+       height: 350px;
+       @media (max-width: 804px) {
+       width: 320px;
+       height: 250px;
+           
+    }
+    @media (max-width: 704px) {
+        display: block;
+        margin: 0 auto;
+        border: 2px solid white;
+       width: 400px;
+       height: 330px;
+        }
+
+        @media (max-width: 420px) {
+            width: 320px;
+            height: 250px;
+            }
+            @media (max-width: 336px) {
+               width: 300px;
+               height: 250px;
+             }
+    }
+    
+     &__left{
+       max-width: 555px;
+       width: 100%;
+       
+
+     }
+
+}
+
+.headerlike{
+    margin: 30px 0;
+   border: 2px solid #242424;
+   margin-top: 80px;
+}
+.img1{
+    width: 56px;
+    height: 56px;
+    margin-left: 20px;
+    margin-top: 30px;
+   
+}
+
+.skills{
+&__wrapper{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+gap: 80px;
+justify-content: center;
+align-items: center;
+margin-top: 80px;
+padding: 60px ;
+@media (max-width: 644px) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+         }
+         @media (max-width: 390px) {
+            grid-template-columns: repeat(1, 1fr);
+            gap: 40px;
+            margin-top: 40px;
+                 }
+}
+
+  &__titleBox{
+    display: flex;
+    justify-content: center;
+  }
+  &__title{
+    margin-top: 30px;
+        font-family: 'Share';
+        font-size: 50px;
+        color: #242424;
+  }
+  &__circles{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    width: 160px;
+    height: 160px;
+    position: relative;
+    margin: 0 auto;
+    gap: 60px;
+    &-outer{
+        height: 160px;
+        width: 160px;
+border-radius: 50% ;
+padding: 20px;
+box-shadow: 6px 6px 10px -1px #5d5d5d ; 
+ }
+  &-inner{
+height: 120px;
+width: 120px;
+border-radius: 50%;
+box-shadow: 4px 4px 6px -1px #5d5d5d ;
+display: flex;
+justify-content: center;
+align-items: center;
+  }
+  &-title{
+    font-family: 'Share';
+    color: #242424;
+  }
+  &-text{
+    font-family: 'Share';
+    color: #242424;
+  }
+}
+}
+
+#number{
+    font-weight: 600px;
+    
+}
+
+circle{
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 20px;
+    stroke-dasharray: 440;
+    stroke-dashoffset: 440;
+    
+    transform: rotate(-90deg);
+    transform-origin: center;
+    animation: anim 5s ease forwards;
+   
+}
+
+svg{
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: rotate(-90deg);
+
+}
+
+@keyframes anim{
+    to{
+        stroke-dashoffset: var(--offset);
+    }
+}
+
+
+
+.projects{
+  
+    &__boxtitle{
+        display: flex;
+        justify-content: center;
+    }
+    &__title{
+        margin-top: 30px;
+        font-family: 'Share';
+        font-size: 50px;
+        color: #242424
+    }
+    &__box{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 50px;
+        margin-top: 30px;
+        @media (max-width: 1474px) {
+            grid-template-columns: repeat(2,1fr);
+           }
+           @media(max-width: 560px)  {
+            grid-template-columns: repeat(1, 1fr);
+        }
+    }
+    &__cards{
+        margin: 0 auto;
+        padding: 30px;
+        border: 2px solid black;
+        border-radius: 20px;
+        width: 450px;
+       @media (max-width: 1474px) {
+        width: 100%;
+        width: 500px;
+       }
+       @media (max-width: 1056px) {
+        width: 100%;
+       
+       }
+       @media (max-width: 1056px) {
+      width: 400px;
+       
+       }
+       @media (max-width: 858px) {
+        width: 300px;
+         
+         }
+         @media (max-width: 654px) {
+   width: 250px;
+
+        }
+       
+        &-text{
+            margin-top: 20px;
+            font-family: 'Share';
+            font-size: 15px;
+            color:#ffffff
+        }
+        &-title{
+            margin-top: 10px;
+            color:#ffffff;
+            font-size: 30px;
+            font-family: 'Share';
+            
+            @media (max-width: 1056px) {
+              font-size: 25px;
+               
+
+               }
+               @media (max-width: 858px) {
+               font-size: 20px;
+                 
+                 }
+                 @media (max-width: 654px) {
+                   font-size: 15px;
+                 
+                         }
+        }
+
+        &-btn{
+            border: 2px solid #242424;
+            border-radius: 7px;
+            margin-top: 20px;
+            font-family: 'Share';
+            font-size: 20px;
+            transition: 0.3s;
+            width: 120px;
+height: 50px;
+            color:#242424 
+
+        }:hover{
+            color: #ffffff;
+            transform: scale(1.05);
+            border-color: #ffffff;
+        }
+    }
+    &__img{
+        width: 400px;
+        height: 300px;
+        border-radius: 20px;
+        border: 2px solid black;
+    }
+}
+
+.footer{
+   background-image: url('/public/images/footer.png');
+   background-repeat: no-repeat;
+   background-position: left ;
+  background-size: 1100px;
+  @media (max-width: 1096px) {
+    background-size: 1000px;
+}
+@media (max-width: 1056px) {
+    background-size: 950px;
+}
+@media (max-width: 438px) {
+  background-size: 850px;
+}
+@media (max-width: 392px) {
+    background-size: 1140px;
+    background-position: left ;
+          }
+  &__together{
+    display: flex;
+    justify-content: center;  
+  }
+ &__title{
+    margin-top: 30px;
+    font-family: 'Share';
+    font-size: 50px;
+  
+    @media (max-width: 538px) {
+       margin-top: 5px;
+              }
+    
+ }
+ &__bigbox{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    @media (max-width: 392px) {
+       align-items: center;
+       flex-direction: column;
+              }
+ }
+   &__contacts{
+padding: 40px;
+display: flex;
+gap: 20px;
+flex-direction: column;
+       border-right: 3px solid #242424;
+       
+       @media (max-width: 448px) {
+        padding: 25px;
+              }
+              @media (max-width: 392px) {
+               border: none;
+               border-bottom: 3px solid #242424;
+               
+                      }
+       &-title{
+        font-family: 'Share';
+    font-size: 30px;
+    color:   #ffffff;;
+    box-shadow: 0 8px 12px  black;
+    @media (max-width: 448px) {
+        font-size: 25px;
+              }
+       }
+       &-link{
+            font-family: 'Share';
+        font-size: 20px;
+        margin-top: 10px;
+       
+        color: #242424;  
+        
+       }
+}
+&__extra{
+    margin-left: 30px;
+    @media (max-width: 530px) {
+        margin-left: 20px;
+    }
+    @media (max-width: 334px) {
+   margin-left: 10px;
+    }
+    @media (max-width: 392px) {
+       margin-left: 0;
+              } 
+   
+    &-title{
+        font-family: 'Share';
+    font-size: 30px;
+    color: #ffffff;
+    @media (max-width: 530px) {
+        font-size: 25px;
+              }
+              @media (max-width: 448px) {
+                font-size: 20px;
+                      }
+    }
+    &-img{
+        width: 50px;
+height: 50px;
+margin-top: 20px;
+
+@media (max-width: 530px) {
+    width: 40px;
+    height: 40px;
+          }
+    }
+   
+    &-img2{
+       
+        width: 55px;
+height: 55px;
+margin-top: 20px;
+margin-left: 50px;
+
+        
+    }:hover{
+        transform: scale(1.05);
+    }
+}
+}
+
+
+   @media (max-width: 334px) {
+    .img1{
+        width: 40px;
+        height: 40px;
+       margin-top: 40px;
+    }
+   }
+
+   
+   
+
+
+ 
+/* фон loader */
+.loader-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: black;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    animation: fadeOut 1.2s ease forwards;
+    animation-delay: 1.5s; /* когда loader исчезает */
+  }
+  
+  /* точки */
+  .dots {
+    display: flex;
+    gap: 8px;
+  }
+  
+  .dots span {
+    width: 10px;
+    height: 10px;
+    background: white;
+    border-radius: 50%;
+    animation: move 0.8s infinite ease-in-out;
+  }
+  
+  /* задержки движения */
+  .dots span:nth-child(1) {
+    animation-delay: 0s;
+  }
+  .dots span:nth-child(2) {
+    animation-delay: 0.15s;
+  }
+  .dots span:nth-child(3) {
+    animation-delay: 0.3s;
+  }
+  
+  /* движение точек */
+  @keyframes move {
+    0%, 80%, 100% {
+      transform: translateY(0);
+      opacity: 0.4;
+    }
+    40% {
+      transform: translateY(-10px);
+      opacity: 1;
+    }
+  }
+  
+  /* исчезновение чёрного фона */
+  @keyframes fadeOut {
+    to {
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
