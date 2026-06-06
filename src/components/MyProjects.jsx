@@ -27,6 +27,7 @@ const MyProjects = () => {
         "PortfolioProjectWebsite",
         "table.update",
         "todolist",
+        "MyPortfolio"
         
     ]
     
